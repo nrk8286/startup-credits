@@ -1,0 +1,85 @@
+schema_version: sourcey.vendor-authoring/v1alpha1
+entity_id: ent_01m0qt0fkpse9agecag6n88hre
+slug: licensespring
+slug_aliases: []
+name: LicenseSpring
+domains:
+  - value: licensespring.com
+    role: primary
+    valid_from: 2026-08-23T17:17:05.000Z
+category: devtools-other
+description: LicenseSpring provides software licensing APIs and SDKs for floating, metered, user-based, and node-locked licenses.
+links:
+  site: https://licensespring.com/
+sources:
+  - source_id: src_c2b75e288156792f4e4a81bca44abe7bd964a03e6f6c92ef4ef0d6740d6c30aa
+    url: https://licensespring.com/startup-program
+programs:
+  - program_id: prg_01m0qt0fksc8sbrvq35agkkz95
+    program_slug: startup-program
+    program_slug_aliases: []
+    title: LicenseSpring Startup Program
+    summary: LicenseSpring's program helps eligible early-stage companies license and monetize their software with a discounted Business Plus subscription.
+    source_ids:
+      - src_c2b75e288156792f4e4a81bca44abe7bd964a03e6f6c92ef4ef0d6740d6c30aa
+offers:
+  - offer_id: off_01m0qt0fks3c5749yvtjk1572q
+    program_id: prg_01m0qt0fksc8sbrvq35agkkz95
+    offer_slug: up-to-75-percent-off-business-plus
+    offer_slug_aliases: []
+    title: Up to 75% off Business Plus for up to two years
+    summary: Eligible startups can receive up to 75% off LicenseSpring's Business Plus tier for up to two years.
+    lifecycle:
+      status: active
+      effective_from: 2026-08-23T17:17:05.000Z
+    economics:
+      consideration:
+        kind: none
+      benefits:
+        - benefit_id: ben_01
+          description: Up to 75% off the Business Plus tier for up to two years
+          kind: discount
+          percentage:
+            kind: up-to
+            basis_points: 7500
+          duration:
+            kind: up-to
+            value: P2Y
+    eligibility:
+      rule:
+        kind: all
+        rules:
+          - criterion_id: cri_01
+            fact: company.age_months
+            kind: predicate
+            operator: lt
+            statement: Startup was founded less than three years ago
+            value:
+              type: number
+              value: 36
+          - criterion_id: cri_02
+            fact: company.employee_count
+            kind: predicate
+            operator: lt
+            statement: Team has fewer than 15 people
+            value:
+              type: number
+              value: 15
+          - criterion_id: cri_03
+            fact: company.is_current_customer
+            kind: predicate
+            operator: eq
+            statement: Applicant is not an existing LicenseSpring customer
+            value:
+              type: boolean
+              value: false
+    roles:
+      terms_authority_entity_id: ent_01m0qt0fkpse9agecag6n88hre
+      access_operator_entity_id: ent_01m0qt0fkpse9agecag6n88hre
+    access:
+      availability: public
+      method: form
+      url: https://licensespring.com/startup-program
+    terms_url: https://licensespring.com/startup-program
+    source_ids:
+      - src_c2b75e288156792f4e4a81bca44abe7bd964a03e6f6c92ef4ef0d6740d6c30aa
