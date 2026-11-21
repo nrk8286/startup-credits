@@ -1,0 +1,65 @@
+schema_version: sourcey.entity-authoring/v1alpha1
+entity:
+  entity_id: ent_01m8033vs0bkr4wtzafqydq1d4
+  slug: confidence-by-spotify
+  slug_aliases: []
+  name: Confidence by Spotify
+  domains:
+    - value: confidence.spotify.com
+      role: primary
+      valid_from: 2026-11-21T00:00:00Z
+  category: data-analytics
+profile:
+  summary: Confidence by Spotify provides feature flags and warehouse-native experimentation for product teams.
+  description: Confidence by Spotify supports feature rollouts, A/B tests, and analysis using a team's data warehouse.
+  links:
+    site: https://confidence.spotify.com/
+sources:
+  - source_id: src_111bcbca2a1e2678e78c563657b8b1d00eb3a408f05a7d14a03b74fc85ef164a
+    url: https://confidence.spotify.com/solutions/startups
+programs:
+  - program_id: prg_01m8033vs0r94214cefj5ah76m
+    program_slug: confidence-startup-program
+    program_slug_aliases: []
+    title: Confidence Startup Program
+    summary: Spotify offers qualifying early-stage startups credits for its Confidence experimentation platform.
+    source_ids:
+      - src_111bcbca2a1e2678e78c563657b8b1d00eb3a408f05a7d14a03b74fc85ef164a
+offers:
+  - offer_id: off_01m8033vs0070sbgahmt9jnfxv
+    program_id: prg_01m8033vs0r94214cefj5ah76m
+    offer_slug: confidence-startup-credits
+    offer_slug_aliases: []
+    title: Up to $75,000 in Confidence credits
+    summary: Qualifying startups can apply for up to $75,000 in credits for Spotify's Confidence experimentation platform.
+    lifecycle:
+      status: active
+      effective_from: 2026-11-21T00:00:00Z
+    economics:
+      consideration:
+        kind: unknown
+      benefits:
+        - benefit_id: ben_01
+          description: Up to $75,000 in Confidence credits
+          kind: credit
+          value:
+            amount:
+              currency: USD
+              minor_units: 7500000
+            kind: up-to
+    eligibility:
+      rule:
+        criterion_id: cri_01
+        kind: manual
+        reason: external-verification
+        statement: Applicants must be pre-Series B, have less than $10 million in annual recurring revenue, and be less than three years old.
+    roles:
+      terms_authority_entity_id: ent_01m8033vs0bkr4wtzafqydq1d4
+      access_operator_entity_id: ent_01m8033vs0bkr4wtzafqydq1d4
+    access:
+      availability: public
+      method: email
+      url: https://confidence.spotify.com/solutions/startups
+      instructions: Email confidence-startups@spotify.com to apply.
+    source_ids:
+      - src_111bcbca2a1e2678e78c563657b8b1d00eb3a408f05a7d14a03b74fc85ef164a
